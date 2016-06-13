@@ -11,4 +11,9 @@ REST比较重要的点是**资源**和**状态转换**。
   * POST，用来新建(create)资源
   * PUT，用来更新(update)资源
   * DELETE，用来删除(delete)资源
+
+  不常用动词：
+  * PATCH（UPDATE）：在服务器更新资源（客户端提供改变的属性）。
+  * HEAD：获取资源的元数据。
+  * OPTIONS：获取信息，关于资源的哪些属性是客户端可以改变的。
 ![](https://github.com/little-sparkle/growler/blob/gh-pages/doc/static/images/restful.png)
