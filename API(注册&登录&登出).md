@@ -122,4 +122,8 @@
 ```
 
 ====
->PS:目前登录相关的API设计，安全等级不高，后续会改进增强安全等级
+>PS:目前登录相关的API设计，安全等级不高，后续会改进增强安全等级  
+> 参考资料:  
+  > * [1](http://blog.csdn.net/newjueqi/article/details/44062849)
+  > * [2](http://blog.csdn.net/newjueqi/article/details/44154791)
+  > * [3](http://blog.csdn.net/newjueqi/article/details/44177063)
