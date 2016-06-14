@@ -25,5 +25,6 @@
 <pre><code>{
     code：0/-x, // 0表示成功，-x表示失败
     message: "success", // 返回值代表的文字信息
+    version: 1, // optional
     data: { key1: value1, key2: value2, ... }
 }</code></pre>
