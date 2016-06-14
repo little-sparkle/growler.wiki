@@ -40,3 +40,83 @@
     "data": {} // optional
   }
 ```
+
+# 登录 /user/signin
+
+## 方法: POST
+支持一下两种方式登录
+* 登录信息以表单形式提交
+* 登录信息使用json格式在POST body中提交
+
+## 参数: 
+* 表单形式
+
+  >(手机号)mobile: string  
+  >(密码)password: string  
+
+* json格式  
+  ```
+  {
+    "mobile": "string",
+    "password": "string"
+  }
+  ```
+
+## 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "message": "success",
+    "data": {
+      "token": "33a644c642bfae094ff44698cccadc60"
+    }
+  }
+```
+* 失败  
+```
+  {
+    "code"：-1,
+    "message": "something is wrong",
+    "data": {} // optional
+  }
+```
+
+# 登出 
+
+## 方法: POST
+支持一下两种方式登出
+* 登出信息以表单形式提交
+* 登出信息使用json格式在POST body中提交
+
+## 参数: 
+* 表单形式
+
+  >(手机号)mobile: string  
+  >(信令)token: string  
+
+* json格式  
+  ```
+  {
+    "mobile": "string",
+    "token": "string"
+  }
+  ```
+
+## 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "message": "success",
+    "data": {} // optional
+  }
+```
+* 失败  
+```
+  {
+    "code"：-1,
+    "message": "something is wrong",
+    "data": {} // optional
+  }
+```
