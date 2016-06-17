@@ -28,7 +28,8 @@
       "version_code": int,
       "is_force": bool,
       "size": long,
-      "url": "string"
+      "url": "string",
+      "md5": "string"
     }
   }
 ```
