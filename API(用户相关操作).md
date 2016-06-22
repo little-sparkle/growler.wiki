@@ -70,6 +70,12 @@
     "message": "success",
     "data": {
       "token": "33a644c642bfae094ff44698cccadc60"
+      "user": {
+        "id": 123456,
+        "name": "abcd",
+        "mobile": "13312341234",
+        "display_name": "ABCD"
+      }
     }
   }
 ```
