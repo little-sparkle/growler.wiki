@@ -12,3 +12,4 @@ Growler是一款功能完备的开源互联网约车引擎，旨在快速孵化�
     * [用户相关操作](https://github.com/little-sparkle/growler/wiki/API(用户相关操作))
     * [OTA](https://github.com/little-sparkle/growler/wiki/API(OTA升级))
     * [角色验证](https://github.com/little-sparkle/growler/wiki/API(角色验证))
+    * [人(或物)车匹配](https://github.com/little-sparkle/growler/wiki/人(或物)车匹配)
