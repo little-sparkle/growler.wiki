@@ -1,7 +1,7 @@
-# API设计概述
+## API设计概述
 Growler开源项目的API采用RESTful风格，严格遵守RESTful风格实现。
 
-# RESTful介绍
+## RESTful介绍
 Representational State Transfer，简称REST，是Roy Fielding博士在2000年他的博士论文中提出来的一种软件架构风格。  
 REST比较重要的点是**资源**和**状态转换**。
 * **资源**，就是网络上的一个实体，或者说是网络上的一个具体信息。它可以是一段文本、一张图片、一首歌曲、一种服务，总之就是一个具体的实在。
@@ -18,7 +18,7 @@ REST比较重要的点是**资源**和**状态转换**。
   * OPTIONS：获取信息，关于资源的哪些属性是客户端可以改变的。
 ![](https://github.com/little-sparkle/growler/blob/gh-pages/doc/static/images/restful.png)
 
-# HTTP状态码（Status Codes）
+## HTTP状态码（Status Codes）
 * 200 OK - [GET]：服务器成功返回用户请求的数据，该操作是幂等的（Idempotent）。
 * 201 CREATED - [POST/PUT/PATCH]：用户新建或修改数据成功。
 * 202 Accepted - [*]：表示一个请求已经进入后台排队（异步任务）
