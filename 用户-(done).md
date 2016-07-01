@@ -1,3 +1,24 @@
+### 检查手机号是否能够注册 /user/mobile_check
+
+#### 方法: POST
+支持以下两种方式注册
+* 注册信息以表单形式提交
+* 注册信息使用json格式在POST body中提交
+
+#### 参数: 
+* 表单形式
+
+  >(手机号)mobile: string 
+
+#### 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "data": {}
+  }
+```
+
 ### 发送注册验证短信 /user/signup_send_sms
 
 #### 方法: POST
