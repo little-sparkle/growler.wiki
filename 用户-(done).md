@@ -1,4 +1,4 @@
-### 注册 /user/signup_send_sms
+### 发送注册验证短信 /user/signup_send_sms
 
 #### 方法: POST
 支持以下两种方式注册
