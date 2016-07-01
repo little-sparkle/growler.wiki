@@ -2,6 +2,7 @@
 
 #### 请求参数
 * 表单形式
+
   >(用户id)user_id: int  
   >(用户信令)token: string  
   >(车辆id)car_id: int 
@@ -28,6 +29,7 @@
 
 #### 请求参数
 * 表单形式
+
   >(用户id)user_id: int  
   >(用户信令)token: string  
   >(当前纬度)latitude: double 
