@@ -15,12 +15,7 @@
 ```
   {
     "code"：0,
-    "data": {
-      "validate_code": {
-        "code": 1234,             // int 验证码
-        "send_time": 12333334444  // long 发送时间
-      }
-    }
+    "data": {}
   }
 ```
 
