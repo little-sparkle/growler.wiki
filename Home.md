@@ -8,14 +8,5 @@ Growler是一款功能完备的开源互联网约车引擎，旨在快速孵化�
 * API
   * [API概述](https://github.com/little-sparkle/growler/wiki/API-概述)
   * [API概要设计](https://github.com/little-sparkle/growler/wiki/API概要设计)
-  * API详细设计
-    * [OTA](https://github.com/little-sparkle/growler/wiki/OTA)
-    * [乘客](https://github.com/little-sparkle/growler/wiki/乘客)
-    * [位置信息](https://github.com/little-sparkle/growler/wiki/位置信息)
-    * [司机](https://github.com/little-sparkle/growler/wiki/司机)
-    * [支付](https://github.com/little-sparkle/growler/wiki/支付)
-    * [用户](https://github.com/little-sparkle/growler/wiki/用户)
-    * [订单](https://github.com/little-sparkle/growler/wiki/订单)
-    * [订单状态码](https://github.com/little-sparkle/growler/wiki/订单状态码)
-    * [车辆](https://github.com/little-sparkle/growler/wiki/车辆)
-    * [验证](https://github.com/little-sparkle/growler/wiki/验证)
+  * API详细设计  
+      **请参考右侧pages栏目**
