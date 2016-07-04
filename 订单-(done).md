@@ -3,7 +3,7 @@
 ##### 请求参数
 * 表单形式
 
-  >(用户id)user_id: string  
+  >(用户id)user_id: int  
   >(用户信令)token: string  
   >(用车类型)car_type: int
   >(当前纬度)src_latitude: double  
@@ -33,7 +33,7 @@
 #### 请求参数
 * 表单形式
 
-  >(用户id)user_id: string  
+  >(用户id)user_id: int  
   >(用户信令)token: string  
   >(用车类型)car_type: int
   >(当前纬度)src_latitude: double  
@@ -143,10 +143,10 @@
         "mobile": "13399992222" // string 司机手机号
       },
 
-      "auto": {                    // object(NULL) 承运车辆
-        "auto_id": 1234,           // int 车辆id
-        "auto_type": 1,            // int 车辆类型1出租车   2顺风车
-        "auto_number": "京N 12345" // string 车牌号码
+      "car": {                    // object(NULL) 承运车辆
+        "car_id": 1234,           // int 车辆id
+        "car_type": 1,            // int 车辆类型1出租车   2顺风车
+        "car_number": "京N 12345" // string 车牌号码
       },
 
       "customer_coupon": {         // obejct(NULL) 乘客的优惠劵
