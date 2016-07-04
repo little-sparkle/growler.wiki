@@ -3,7 +3,7 @@
 ##### 请求参数
 * 表单形式
 
-  >(用户id)user_id: string  
+  >(用户id)user_id: int  
   >(用户信令)token: string  
   >(当前纬度)latitude: double  
   >(当前经度)longitude: double  
