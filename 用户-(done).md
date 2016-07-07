@@ -1,11 +1,16 @@
-## 检查手机号是否能够注册 /user/mobile_check [POST]
+### (done)检查手机号是否能够注册 /user/mobile_check
 
-##### 参数: 
+#### 方法: POST
+支持以下两种方式注册
+* 注册信息以表单形式提交
+* 注册信息使用json格式在POST body中提交
+
+#### 参数: 
 * 表单形式
 
   >(手机号)mobile: string 
 
-##### 返回值  
+#### 返回值  
 * 成功  
 ```
   {
@@ -14,14 +19,19 @@
   }
 ```
 
-## 发送注册验证短信 /user/signup_send_sms [POST]
+### (done)发送注册验证短信 /user/signup_send_sms
 
-##### 参数: 
+#### 方法: POST
+支持以下两种方式注册
+* 注册信息以表单形式提交
+* 注册信息使用json格式在POST body中提交
+
+#### 参数: 
 * 表单形式
 
   >(手机号)mobile: string 
 
-##### 返回值  
+#### 返回值  
 * 成功  
 ```
   {
@@ -30,16 +40,21 @@
   }
 ```
 
-## 注册 /user/signup [POST]
+### (done)注册 /user/signup
 
-##### 参数: 
+#### 方法: POST
+支持以下两种方式注册
+* 注册信息以表单形式提交
+* 注册信息使用json格式在POST body中提交
+
+#### 参数: 
 * 表单形式
 
   >(手机号)mobile: string  
   >(密码)password: string  
   >(验证码)auth_code: string(4/6位)
 
-##### 返回值  
+#### 返回值  
 * 成功  
 ```
   {
@@ -68,15 +83,20 @@
   }
 ```
 
-## 登录 /user/signin [POST]
+### (done)登录 /user/signin
 
-##### 参数: 
+#### 方法: POST
+支持以下两种方式登录
+* 登录信息以表单形式提交
+* 登录信息使用json格式在POST body中提交
+
+#### 参数: 
 * 表单形式
 
   >(手机号)mobile: string  
   >(密码)password: string  
 
-##### 返回值  
+#### 返回值  
 * 成功  
 ```
   {
@@ -105,15 +125,21 @@
   }
 ```
 
-## 登出/user/signout [POST]
+### (done)登出/user/signout 
 
-##### 参数: 
+#### 方法: POST
+支持以下两种方式登出
+* 登出信息以表单形式提交
+* 登出信息使用json格式在POST body中提交
+
+#### 参数: 
 * 表单形式
 
   >(用户id)user_id: string  
   >(信令)token: string  
 
-##### 返回值  
+
+#### 返回值  
 * 成功  
 ```
   {
