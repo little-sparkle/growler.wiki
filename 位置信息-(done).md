@@ -1,4 +1,4 @@
-## 报告位置 /location/report [POST]
+## (done)报告位置 /location/report [POST]
 
 ##### 请求参数
 * 表单形式
