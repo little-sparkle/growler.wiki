@@ -54,6 +54,7 @@
         "lng": 123.123,                                 // double(NULL) 当前经度
         "loc_report_time": 123456,                      // long(NULL) 位置上报时间
         "driver_type": 1,                               // int 司机类型 出租车司机/快车司机
+        "rate": 48,                                     // int 司机评分 1~50
 
         "driving_license_type": "A1",                   // string(NULL) 驾驶证类型
         "driving_license": "xxxxx",                     // string(NULL) 驾驶证号
