@@ -66,6 +66,7 @@
         "nickname": "张小三",                                    // string(NULL) 昵称
         "realname": "李小四",                                    // string(NULL) 真实姓名
         "thumb": "http://static.s3.amazon.com/xxx_128x128.jpg", // string(NULL) 头像地址, 
+        "rate": 48,                                             // int 用户评分 1~50
         "b_y": 2014,                                            // int(NULL) 生日-年
         "b_m": 2,                                               // int(NULL) 生日-月
         "b_d": 31,                                              // int(NULL) 生日-日
