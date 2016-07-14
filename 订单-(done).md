@@ -1,15 +1,16 @@
-## 请求立即用车 /order/request/now [POST]
+## 请求用车 /order/request/now [POST]
 
 ##### 请求参数
 * 表单形式
 
   >(用户id)user_id: int  
   >(用户信令)token: string  
-  >(用车类型)car_type: int
+  >(用车类型: 1出租车, 2快车)car_type: int
   >(当前纬度)src_latitude: double  
   >(当前经度)src_longitude: double  
-  >(用车纬度)dest_latitude: double  
-  >(用车经度)dest_longitude: double  
+  >(目的地纬度)dest_latitude: double  
+  >(目的地经度)dest_longitude: double  
+  >(用车方式:1实时, 2预约)type: int  
   >(用车时间)timestamp: long  
 
 
@@ -18,42 +19,8 @@
 ```
   {
     "code"：0,
-    "data": {
-      order: {
-        "order_id": 123456,                      // int 当前订单id 
-        "status_code": -1,                 // int 当前订单状态
-        "status_description": "订单已经取消" // string 订单状态描述
-      }
-    }
+    "data": {}
   }
-```
-
-## 请求预约用车 /order/request/reservation [POST]
-
-#### 请求参数
-* 表单形式
-
-  >(用户id)user_id: int  
-  >(用户信令)token: string  
-  >(用车类型)car_type: int
-  >(当前纬度)src_latitude: double  
-  >(当前经度)src_longitude: double  
-  >(用车纬度)dest_latitude: double  
-  >(用车经度)dest_longitude: double  
-  >(用车时间)timestamp: long  
-
-#### 返回值  
-* 成功  
-```
-  {
-    "code"：0,
-    "data": {
-      order: {
-        "order_id": 123456,                      // int 当前订单id 
-        "status_code": -1,                 // int 当前订单状态
-        "status_description": "订单已经取消" // string 订单状态描述
-      }
-    }
 ```
 
 ## 司机确认派单 /order/driver/confirm [POST]
@@ -63,7 +30,7 @@
 
   >(用户id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int  
+  >(订单id)order_id: int
   >(接单时间)timestamp: long  
 
 #### 返回值  
@@ -91,27 +58,6 @@
   {
     "code"：0,
     "data": {}
-  }
-```
-
-## 历史订单 /order/history [GET]
-
-#### 请求参数
-* 表单形式
-
-  >(用户id)user_id: int   
-  >(用户信令)token: string  
-  >(索引)last_index: int
-  >(每页数量)page_count: int
-
-#### 返回值  
-* 成功  
-```
-  {
-    "code"：0,
-    "data": {
-      TBD
-    }
   }
 ```
 
@@ -222,7 +168,7 @@
 * 表单形式
   >(用户id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int  
+  >(订单id)order_id: int
   >(暂停时间)timestamp: long  
 
 ```
