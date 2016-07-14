@@ -63,7 +63,7 @@
 
   >(用户id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(接单时间)timestamp: long  
 
 #### 返回值  
@@ -201,7 +201,7 @@
 * 表单形式
   >(用户id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(暂停时间)timestamp: long  
 
 ```
