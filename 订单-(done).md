@@ -94,6 +94,27 @@
   }
 ```
 
+## 历史订单 /order/history [GET]
+
+#### 请求参数
+* 表单形式
+
+  >(用户id)user_id: int   
+  >(用户信令)token: string  
+  >(索引)last_index: int
+  >(每页数量)page_count: int
+
+#### 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "data": {
+      TBD
+    }
+  }
+```
+
 ## 获取订单信息 /order/info [GET]
 
 #### 请求参数
