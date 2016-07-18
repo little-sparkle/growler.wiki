@@ -69,6 +69,7 @@
 
 #### 请求参数
 * 表单形式
+
   >(用户id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
@@ -138,6 +139,7 @@
 
 #### 请求参数
 * 表单形式
+
   >(司机id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
@@ -150,11 +152,13 @@
     "code"：0,
     "data": {}
   }
+```
 
 ## (done)司机-开始行程 /order/dirver/start [POST]
 
 #### 请求参数
 * 表单形式
+
   >(司机id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
@@ -173,6 +177,7 @@
 
 #### 请求参数
 * 表单形式
+
   >(司机id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
@@ -191,23 +196,31 @@
 
 #### 请求参数
 * 表单形式
+
   >(司机id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
   >(暂停时间)timestamp: long  
 
+#### 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "data": {}
+  }
 ```
 
 ## (done)司机-恢复暂停运单 /order/driver/restart [POST]
 
 #### 请求参数
 * 表单形式
+
   >(司机id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
   >(暂停时间)timestamp: long  
 
-```
 
 #### 返回值  
 * 成功  
@@ -222,18 +235,28 @@
 
 #### 请求参数
 * 表单形式
-  >(用户
-  id)user_id: int  
+
+  >(用户id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
   >(取消时间)timestamp: long  
   >(取消原因码)reason_code: int
   >(取消原因描述)reason_description: string
 
+#### 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "data": {}
+  }
+```
+
 ## (done)乘客-取消运单 /order/customer/cancel [POST]
 
 #### 请求参数
 * 表单形式
+
   >(用户
   id)user_id: int  
   >(用户信令)token: string  
