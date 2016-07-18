@@ -65,7 +65,7 @@
   }
 ```
 
-## 获取订单信息 /order/info [GET]
+## (done)获取订单信息 /order/info [GET]
 
 #### 请求参数
 * 表单形式
@@ -95,7 +95,7 @@
         "rate_customer": 50,                 // int(NULL) 对乘客的评分 
         "route_path": "http://xxx.com/path", // string(NULL) 路径经纬度文件地址
         "guess_price": 1234,                 // int(NULL) 预计车费
-        "guess_ distance": 3000,             // int(NULL) 预计里程
+        "guess_distance": 3000,             // int(NULL) 预计里程
         "real_distance": 1222,               // int(NULL) 实际里程
         "due_price": 2800,                   // int(NULL) 应付金额
         "discount_price": 100,               // int(NULL) 折扣金额
@@ -134,11 +134,28 @@
   }
 ```
 
-## 开始行程 /order/start [POST]
+## (done)司机-到达乘车地点 /order/dirver/arrived [POST]
 
 #### 请求参数
 * 表单形式
-  >(用户id)user_id: int  
+  >(司机id)user_id: int  
+  >(用户信令)token: string  
+  >(订单id)order_id: int
+  >(开始时间)timestamp: long  
+
+#### 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "data": {}
+  }
+
+## (done)司机-开始行程 /order/dirver/start [POST]
+
+#### 请求参数
+* 表单形式
+  >(司机id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
   >(开始时间)timestamp: long  
@@ -152,11 +169,11 @@
   }
 ```
 
-## 运单结束 /order/finish [POST]
+## (done)司机-运单结束 /order/driver/finish [POST]
 
 #### 请求参数
 * 表单形式
-  >(用户id)user_id: int  
+  >(司机id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
   >(结束时间): timestamp
@@ -170,11 +187,22 @@
   }
 ```
 
-## 暂停运单 /order/pause [POST]
+## (done)司机-暂停运单 /order/driver/pause [POST]
 
 #### 请求参数
 * 表单形式
-  >(用户id)user_id: int  
+  >(司机id)user_id: int  
+  >(用户信令)token: string  
+  >(订单id)order_id: int
+  >(暂停时间)timestamp: long  
+
+```
+
+## (done)司机-恢复暂停运单 /order/driver/restart [POST]
+
+#### 请求参数
+* 表单形式
+  >(司机id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
   >(暂停时间)timestamp: long  
@@ -190,16 +218,29 @@
   }
 ```
 
-## 取消运单 /order/cancel [POST]
+## (done)司机-取消运单 /order/driver/cancel [POST]
 
 #### 请求参数
 * 表单形式
-  >(用户id)user_id: int  
+  >(用户
+  id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int
   >(取消时间)timestamp: long  
   >(取消原因码)reason_code: int
-  >(取消原因描述)reason_code: string
+  >(取消原因描述)reason_description: string
+
+## (done)乘客-取消运单 /order/customer/cancel [POST]
+
+#### 请求参数
+* 表单形式
+  >(用户
+  id)user_id: int  
+  >(用户信令)token: string  
+  >(订单id)order_id: int
+  >(取消时间)timestamp: long  
+  >(取消原因码)reason_code: int
+  >(取消原因描述)reason_description: string
 
 #### 返回值  
 * 成功  
