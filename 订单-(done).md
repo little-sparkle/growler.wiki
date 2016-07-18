@@ -25,6 +25,8 @@
 
 ## 司机确认派单 /order/driver/confirm [POST]
 
+  TODO: 二期增加司机确认环节
+
 #### 请求参数
 * 表单形式
 
@@ -43,6 +45,8 @@
 ```
 
 ## 司机拒绝派单 /order/driver/refuse [POST]
+
+  TODO: 二期增加司机确认环节
 
 #### 请求参数
 * 表单形式
@@ -98,16 +102,20 @@
         "real_price": 2700,                  // int(NULL) 实际付款金额
       },
 
-      "driver": {               // object(NULL) 承运司机
-        "user_id": 123,         // int 司机id
-        "nickname": "张师傅",    // string 司机称呼
-        "mobile": "13399992222" // string 司机手机号
+      "driver": {                // object(NULL) 承运司机
+        "user_id": 123,          // int 司机id
+        "nickname": "张师傅",     // string 司机称呼
+        "mobile": "13399992222", // string 司机手机号
+        "lat": 123.123,          // double 司机当前纬度
+        "lng": 123.123           // double 司机当前经度
       },
 
-      "customer": {             // object 乘客
-        "user_id": 123,         // int 司机id
-        "nickname": "和平",      // string 乘客称呼
-        "mobile": "13399992222" // string 司机手机号
+      "customer": {              // object 乘客
+        "user_id": 123,          // int 司机id
+        "nickname": "和平",       // string 乘客称呼
+        "mobile": "13399992222", // string 司机手机号
+        "lat": 123.123,          // double 乘客当前维度
+        "lng": 123.123           // double 乘客当前经度
       },
 
       "car": {                    // object(NULL) 承运车辆
