@@ -185,34 +185,6 @@ QueryParameter index[int]
   }
 ```
 
-## 给司机评价 /driver/rate [POST]
-
-#### 请求参数
-```
-FieldParameter user_id[string]
-FieldParameter token[string]
-FieldParameter driver_id[string]
-FieldParameter order_id[string]
-FieldParameter star[float]
-FieldParameter comment[string]
-```
-
-#### 返回值  
-* 成功  
-```
-  {
-    "code"：0,
-    "data": {}
-  }
-```
-* 失败  
-```
-  {
-    "code"：-1,
-    "data": {} // optional
-  }
-```
-
 ## 更新详细信息 /driver/update [POST]
 
 #### 请求参数
