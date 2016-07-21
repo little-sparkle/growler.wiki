@@ -274,7 +274,7 @@
   }
 ```
 
-## 给司机评价 /order/rate [POST]
+## 给运单评价 /order/rate [POST]
 
 #### 请求参数
 ```
