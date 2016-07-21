@@ -158,33 +158,6 @@
   }
 ```
 
-## 获取司机评价 /driver/rate [GET]
-
-#### 请求参数
-```
-QueryParameter user_id[string],
-QueryParameter token[string],
-QueryParameter driver_id[string]
-QueryParameter page_count[int]
-QueryParameter index[int]
-```
-
-#### 返回值  
-* 成功  
-```
-  {
-    "code"：0,
-    "data": {
-      "star": 0.0 ~ 5.0,
-      "comment": [
-        "comment1",
-        "comment2",
-        "comment3"
-      ]
-    }
-  }
-```
-
 ## 更新详细信息 /driver/update [POST]
 
 #### 请求参数
