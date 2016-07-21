@@ -273,3 +273,22 @@
     "data": {}
   }
 ```
+
+## 给司机评价 /order/rate [POST]
+
+#### 请求参数
+```
+FieldParameter user_id[string]
+FieldParameter token[string]
+FieldParameter order_id[string]
+FieldParameter star[int] // 0, 10, 20, 30, 40, 50
+```
+
+#### 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "data": {}
+  }
+```
