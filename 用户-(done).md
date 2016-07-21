@@ -148,3 +148,22 @@
     "data": {}
   }
 ```
+
+## 获取评价 /user/rate [GET]
+
+#### 请求参数
+```
+QueryParameter user_id[string]
+QueryParameter token[string]
+```
+
+#### 返回值  
+* 成功  
+```
+  {
+    "code"：0,
+    "data": {
+      "star": int
+    }
+  }
+```
