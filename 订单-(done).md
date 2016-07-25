@@ -137,7 +137,7 @@
 
   >(司机id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(开始时间)timestamp: long  
 
 #### 返回值  
@@ -156,7 +156,7 @@
 
   >(司机id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(开始时间)timestamp: long  
 
 #### 返回值  
@@ -175,7 +175,7 @@
 
   >(司机id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(结束时间): timestamp
 
 #### 返回值  
@@ -194,7 +194,7 @@
 
   >(司机id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(暂停时间)timestamp: long  
 
 #### 返回值  
@@ -213,7 +213,7 @@
 
   >(司机id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(暂停时间)timestamp: long  
 
 
@@ -233,10 +233,10 @@
 
   >(用户id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(取消时间)timestamp: long  
-  >(取消原因码)reason_code: int
-  >(取消原因描述)reason_description: string
+  >(取消原因码)reason_code: int  
+  >(取消原因描述)reason_description: string  
 
 #### 返回值  
 * 成功  
@@ -252,12 +252,11 @@
 #### 请求参数
 * 表单形式
 
-  >(用户
-  id)user_id: int  
+  >(用户id)user_id: int  
   >(用户信令)token: string  
-  >(订单id)order_id: int
+  >(订单id)order_id: int  
   >(取消时间)timestamp: long  
-  >(取消原因码)reason_code: int
+  >(取消原因码)reason_code: int  
   >(取消原因描述)reason_description: string
 
 #### 返回值  
@@ -271,13 +270,11 @@
 
 ## 给运单评价 /order/rate [POST]
 
-#### 请求参数
-```
-FieldParameter user_id[string]
-FieldParameter token[string]
-FieldParameter order_id[string]
-FieldParameter star[int] // 0, 10, 20, 30, 40, 50
-```
+#### 表单形式
+  >(用户id)user_id: int  
+  >(用户信令)token: string  
+  >(订单id)order_id: int  
+  >(订单id)rate: int  // 0, 5, 10, 15 ... 50
 
 #### 返回值  
 * 成功  
