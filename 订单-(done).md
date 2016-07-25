@@ -5,7 +5,7 @@
 
   >(用户id)user_id: int  
   >(用户信令)token: string  
-  >(用车类型: 1出租车, 2快车)car_type: int
+  >(用车类型: 1出租车, 2快车)car_type: int  
   >(当前纬度)src_latitude: double  
   >(当前经度)src_longitude: double  
   >(目的地纬度)dest_latitude: double  
@@ -16,12 +16,7 @@
 
 #### 返回值  
 * 成功  
-```
-  {
-    "code"：0,
-    "data": {}
-  }
-```
+  参考 order/info
 
 ## 司机确认派单 /order/driver/confirm [POST]
 
