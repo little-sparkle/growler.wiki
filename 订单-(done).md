@@ -274,7 +274,7 @@
   >(用户id)user_id: int  
   >(用户信令)token: string  
   >(订单id)order_id: int  
-  >(订单id)rate: int  // 0, 5, 10, 15 ... 50
+  >(评价)rate: int  // 0, 5, 10, 15 ... 50
 
 #### 返回值  
 * 成功  
