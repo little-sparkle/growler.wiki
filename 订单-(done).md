@@ -63,7 +63,7 @@
 ## (done)获取订单信息 /order/info [GET]
 
 #### 请求参数
-* 表单形式
+* URL参数形式
 
   >(用户id)user_id: int  
   >(用户信令)token: string  
