@@ -33,7 +33,7 @@
 ## (done)获取详细信息 /driver/info [GET]
 
 #### 请求参数
-* 表单形式
+* URL参数形式
 
   >(用户id)user_id: int  
   >(用户信令)token: string
@@ -126,7 +126,7 @@
 ## (todo)查询周围车辆 /driver/radar [GET]
 
 #### 请求参数
-* 表单形式
+* URL参数形式
 
   >(用户id)user_id: int  
   >(用户信令)token: string  
